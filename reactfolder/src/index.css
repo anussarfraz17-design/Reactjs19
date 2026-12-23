@@ -13,9 +13,33 @@ body{
 body{
   background-color: black;
 }
-.card{
-  background-color: aqua;
-  border-radius: 10px;
-  margin: 50px;
+.parent{
   padding: 20px;
+  flex-wrap: wrap;
+  display: flex;
+  gap: 20px;
+}
+.card{
+  width: 300px;
+  background-color: #333;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid white;
+  text-align: center;
+}
+.card button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    color: black; 
+}
+.card img{
+  height: 120px;
+  width: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.card p{
+  margin: 20px 0;
+  padding: 10px;
 }
